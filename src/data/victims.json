@@ -25,7 +25,7 @@
     "sanggunian": [
       "bantayog-liliosa-hilao"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": "Ayon sa Bantayog, 23 taong gulang (hindi 21 gaya ng nasa mockup)."
   },
   {
@@ -52,7 +52,7 @@
     "sanggunian": [
       "bantayog-macli-ing"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": "Hindi tiyak ang eksaktong lugar ng bahay; ginamit ang Bugnay, Tinglayan (kaniyang barrio)."
   },
   {
@@ -81,7 +81,7 @@
     "sanggunian": [
       "bantayog-edgar-jopson"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": "Petsa ng pagkamatay hinango mula sa 'kinabukasan' ng pagkahuli noong Set. 20, 1982."
   },
   {
@@ -108,7 +108,7 @@
     "sanggunian": [
       "bantayog-eman-lacaba"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": null
   },
   {
@@ -135,7 +135,7 @@
     "sanggunian": [
       "bantayog-governor-evelio-javier"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": "Sinasabi ng Bantayog na 44, ngunit 43 kung susundin ang mga petsa ng kapanganakan at kamatayan."
   },
   {
@@ -163,7 +163,7 @@
     "sanggunian": [
       "bantayog-lorena-barros"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": null
   },
   {
@@ -191,7 +191,7 @@
     "sanggunian": [
       "bantayog-juan-escandor"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": "Ayon sa militar, namatay siya sa isang engkuwentro sa Bohol Avenue, Lungsod Quezon; hindi naipaliwanag ang mga salungat na detalye."
   },
   {
@@ -219,7 +219,7 @@
     "sanggunian": [
       "bantayog-hermon-lagman"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": "Hindi tiyak kung saan siya nawala sa pagitan ng Lungsod Quezon at Pasay."
   },
   {
@@ -246,7 +246,7 @@
     "sanggunian": [
       "bantayog-rizalina-ilagan"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": null
   },
   {
@@ -273,7 +273,7 @@
     "sanggunian": [
       "bantayog-fr-tullio-favali"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": null
   },
   {
@@ -300,7 +300,7 @@
     "sanggunian": [
       "bantayog-cesar-climaco"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": null
   },
   {
@@ -328,7 +328,7 @@
     "sanggunian": [
       "bantayog-alex-orcullo"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": null
   },
   {
@@ -356,7 +356,7 @@
     "sanggunian": [
       "bantayog-ninoy-aquino"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": null
   },
   {
@@ -383,7 +383,7 @@
     "sanggunian": [
       "bantayog-jacobo-amatong"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": "Magkasalungat ang mga petsa sa Bantayog; Set. 24, 1984 ang nakatalang petsa ng kamatayan."
   },
   {
@@ -410,7 +410,7 @@
     "sanggunian": [
       "bantayog-bobby-dela-paz"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": "Namatay pagsapit ng hatinggabi; Abril 24, 1982 ang nakatalang petsa ng kamatayan."
   },
   {
@@ -437,7 +437,7 @@
     "sanggunian": [
       "bantayog-fr-rudy-romano"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": null
   },
   {
@@ -464,7 +464,7 @@
     "sanggunian": [
       "bantayog-puri-purificacion-pedro"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": null
   },
   {
@@ -491,7 +491,7 @@
     "sanggunian": [
       "bantayog-tagamolila-antonio-sandoval"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": null
   },
   {
@@ -518,7 +518,7 @@
     "sanggunian": [
       "bantayog-jessica-sales"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": "Magkasalungat ang petsa sa Bantayog (Hulyo 30 o 31, 1977)."
   },
   {
@@ -545,7 +545,7 @@
     "sanggunian": [
       "bantayog-cristina-catalla"
     ],
-    "beripikado": false,
+    "beripikado": true,
     "tala": null
   }
 ]
