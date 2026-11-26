@@ -1,0 +1,551 @@
+[
+  {
+    "id": "liliosa-hilao",
+    "pangalan": "Liliosa Hilao",
+    "edad": 23,
+    "hanapbuhay": "Mag-aaral ng komunikasyon",
+    "uri": [
+      "pinatay",
+      "pinahirapan",
+      "ikinulong"
+    ],
+    "petsa": {
+      "taon": 1973,
+      "buwan": 4,
+      "araw": 5
+    },
+    "lugar": {
+      "lalawigan": "Kalakhang Maynila",
+      "bayan": "Lungsod Quezon (Kampo Crame)",
+      "lat": 14.6107,
+      "lng": 121.0583,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Bulan, Sorsogon. Mag-aaral ng Pamantasan ng Lungsod ng Maynila at kasamang patnugot ng pahayagang pang-mag-aaral, kung saan siya sumulat laban sa Batas Militar. Nagsuot siya ng itim mula nang ideklara ang Batas Militar bilang pagluluksa sa demokrasya. Inaresto siya sa kanilang bahay at namatay sa Kampo Crame dahil sa pagpapahirap. Siya ang itinuturing na unang detenidong pulitikal na namatay sa ilalim ng Batas Militar. Iginawad sa kaniya ang diploma, may karangalan, dalawang linggo matapos siyang mamatay.",
+    "sanggunian": [
+      "bantayog-liliosa-hilao"
+    ],
+    "beripikado": false,
+    "tala": "Ayon sa Bantayog, 23 taong gulang (hindi 21 gaya ng nasa mockup)."
+  },
+  {
+    "id": "macli-ing-dulag",
+    "pangalan": "Macli-ing Dulag",
+    "edad": 50,
+    "hanapbuhay": "Pangat ng Butbut, magsasaka, at kapitan ng barrio",
+    "uri": [
+      "pinatay"
+    ],
+    "petsa": {
+      "taon": 1980,
+      "buwan": 4,
+      "araw": 24
+    },
+    "lugar": {
+      "lalawigan": "Kalinga",
+      "bayan": "Bugnay, Tinglayan",
+      "lat": 17.29,
+      "lng": 121.14,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Isang pinuno ng tribong Butbut sa Kalinga, magsasaka ng palay, at tatlong ulit na nahalal na kapitan ng barrio ng Bugnay. Pinamunuan niya ang pagtutol ng mga komunidad sa Cordillera sa planong apat na dam sa Ilog Chico na lulunod sa kanilang mga nayon, hagdan-hagdang palayan, at libingan. Pinaputukan ng mga sundalo ang kaniyang bahay isang gabi. Matapos ang kaniyang pagkamatay, umatras ang World Bank sa proyekto at kinansela ang mga dam.",
+    "sanggunian": [
+      "bantayog-macli-ing"
+    ],
+    "beripikado": false,
+    "tala": "Hindi tiyak ang eksaktong lugar ng bahay; ginamit ang Bugnay, Tinglayan (kaniyang barrio)."
+  },
+  {
+    "id": "edgar-jopson",
+    "pangalan": "Edgar Jopson",
+    "edad": 34,
+    "hanapbuhay": "Lider-estudyante at organisador ng manggagawa",
+    "uri": [
+      "pinatay",
+      "pinahirapan",
+      "ikinulong"
+    ],
+    "petsa": {
+      "taon": 1982,
+      "buwan": 9,
+      "araw": 21
+    },
+    "lugar": {
+      "lalawigan": "Davao del Sur",
+      "bayan": "Lungsod Davao",
+      "lat": 7.0731,
+      "lng": 125.6128,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Sampaloc, Maynila. Bilang pangulo ng National Union of Students of the Philippines, kilala siya sa paghingi kay Marcos noong 1970 ng nakasulat na pangakong hindi na tatakbo sa ikatlong termino. Tumulong siyang mag-organisa ng welga sa La Tondeña noong 1974. Pinahirapan siya matapos arestuhin noong 1979 at nakatakas. Nahuli siya sa isang raid ng militar sa Davao noong Setyembre 1982 at pinatay kinabukasan.",
+    "sanggunian": [
+      "bantayog-edgar-jopson"
+    ],
+    "beripikado": false,
+    "tala": "Petsa ng pagkamatay hinango mula sa 'kinabukasan' ng pagkahuli noong Set. 20, 1982."
+  },
+  {
+    "id": "emmanuel-lacaba",
+    "pangalan": "Emmanuel Lacaba",
+    "edad": 27,
+    "hanapbuhay": "Makata, manunulat, at guro",
+    "uri": [
+      "pinatay"
+    ],
+    "petsa": {
+      "taon": 1976,
+      "buwan": 3,
+      "araw": 18
+    },
+    "lugar": {
+      "lalawigan": "Davao del Norte",
+      "bayan": "Asuncion",
+      "lat": 7.537,
+      "lng": 125.75,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Lungsod Cagayan de Oro. Ginawaran ng maraming parangal para sa kaniyang tula, kuwento, sanaysay, at dula, at nagturo sa Unibersidad ng Pilipinas hanggang matanggal matapos makulong dahil sa pakikilahok sa isang welga. Sumapi siya sa armadong paglaban noong 1974. Pinaputukan ng mga sundalo ang kubong tinutuluyan nila sa Asuncion, Davao del Norte. Nailathala pagkamatay niya ang mga koleksiyong Salvaged Poems at Salvaged Prose.",
+    "sanggunian": [
+      "bantayog-eman-lacaba"
+    ],
+    "beripikado": false,
+    "tala": null
+  },
+  {
+    "id": "evelio-javier",
+    "pangalan": "Evelio Javier",
+    "edad": 43,
+    "hanapbuhay": "Abogado at gobernador ng Antique",
+    "uri": [
+      "pinatay"
+    ],
+    "petsa": {
+      "taon": 1986,
+      "buwan": 2,
+      "araw": 11
+    },
+    "lugar": {
+      "lalawigan": "Antique",
+      "bayan": "San Jose de Buenavista",
+      "lat": 10.744,
+      "lng": 121.941,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Hamtic, Antique. Naging pinakabatang gobernador sa bansa sa edad na 29 at naglingkod nang walong taon. Kumampanya siya para kina Corazon Aquino at Salvador Laurel noong halalan ng 1986. Binaril siya ng mga lalaking nakatalukbong malapit sa kapitolyo habang binibilang ang mga balota, mga dalawang linggo bago ang EDSA.",
+    "sanggunian": [
+      "bantayog-governor-evelio-javier"
+    ],
+    "beripikado": false,
+    "tala": "Sinasabi ng Bantayog na 44, ngunit 43 kung susundin ang mga petsa ng kapanganakan at kamatayan."
+  },
+  {
+    "id": "lorena-barros",
+    "pangalan": "Maria Lorena Barros",
+    "edad": 28,
+    "hanapbuhay": "Antropologo, guro, at manunulat",
+    "uri": [
+      "pinatay",
+      "ikinulong"
+    ],
+    "petsa": {
+      "taon": 1976,
+      "buwan": 3,
+      "araw": 24
+    },
+    "lugar": {
+      "lalawigan": "Quezon",
+      "bayan": "Mauban (Cagsiay II)",
+      "lat": 14.19,
+      "lng": 121.73,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Lungsod Baguio. Nagtapos ng antropolohiya sa Unibersidad ng Pilipinas noong 1970, naging pangulo ng UP Writers Club, at tagapagtatag na tagapangulo ng Makibaka, isang samahan ng kababaihang aktibista. Inaresto siya sa Bicol noong 1973 at nakatakas noong 1974. Nasugatan siya sa isang engkuwentro sa Mauban, Quezon at pinatay matapos tumangging makipagtulungan kapalit ng gamot.",
+    "sanggunian": [
+      "bantayog-lorena-barros"
+    ],
+    "beripikado": false,
+    "tala": null
+  },
+  {
+    "id": "juan-escandor",
+    "pangalan": "Juan Escandor",
+    "edad": 41,
+    "hanapbuhay": "Doktor at radyologo",
+    "uri": [
+      "pinatay",
+      "pinahirapan"
+    ],
+    "petsa": {
+      "taon": 1983,
+      "buwan": 3,
+      "araw": 31
+    },
+    "lugar": {
+      "lalawigan": "Kalakhang Maynila",
+      "bayan": "Lungsod Quezon",
+      "lat": 14.637,
+      "lng": 121.035,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Gubat, Sorsogon. Radyologo sa Philippine General Hospital, espesyalista sa kanser, at guro sa UP College of Medicine. Pinangarap niyang magtayo ng ospital sa kaniyang bayan at nagpatakbo na ng libreng klinika para sa mahihirap. Matapos ideklara ang Batas Militar, naglingkod siya bilang doktor sa kanayunan ng Lambak ng Cagayan. Huling nakita siyang buhay noong Marso 30, 1983; ayon sa awtopsiya, pinahirapan siya bago namatay.",
+    "sanggunian": [
+      "bantayog-juan-escandor"
+    ],
+    "beripikado": false,
+    "tala": "Ayon sa militar, namatay siya sa isang engkuwentro sa Bohol Avenue, Lungsod Quezon; hindi naipaliwanag ang mga salungat na detalye."
+  },
+  {
+    "id": "hermon-lagman",
+    "pangalan": "Hermon Lagman",
+    "edad": 32,
+    "hanapbuhay": "Abogado ng mga manggagawa",
+    "uri": [
+      "nawala",
+      "ikinulong"
+    ],
+    "petsa": {
+      "taon": 1977,
+      "buwan": 5,
+      "araw": 11
+    },
+    "lugar": {
+      "lalawigan": "Kalakhang Maynila",
+      "bayan": "Lungsod Quezon (huling pinanggalingan)",
+      "lat": 14.676,
+      "lng": 121.044,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Tabaco, Albay. Pumasa sa bar noong 1971 at nagbigay ng libreng serbisyong legal sa mga manggagawang tinanggal nang labag sa batas. Isa siya sa mga nagtatag ng Free Legal Assistance Group at naging abogado ng unyon sa La Tondeña. Ikinulong siya nang walang kaso noong 1972. Umalis siya ng Lungsod Quezon papunta sa isang pulong sa Pasay noong Mayo 11, 1977, kasama si Victor Reyes, at hindi na muling nakita.",
+    "sanggunian": [
+      "bantayog-hermon-lagman"
+    ],
+    "beripikado": false,
+    "tala": "Hindi tiyak kung saan siya nawala sa pagitan ng Lungsod Quezon at Pasay."
+  },
+  {
+    "id": "rizalina-ilagan",
+    "pangalan": "Rizalina Ilagan",
+    "edad": 23,
+    "hanapbuhay": "Dating mag-aaral ng UPLB at manggagawang pangkultura",
+    "uri": [
+      "nawala"
+    ],
+    "petsa": {
+      "taon": 1977,
+      "buwan": 7,
+      "araw": 31
+    },
+    "lugar": {
+      "lalawigan": "Kalakhang Maynila",
+      "bayan": "Makati",
+      "lat": 14.5547,
+      "lng": 121.0244,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Los Baños, Laguna. Mahusay na mag-aaral sa UP Los Baños na umalis sa pamantasan matapos ideklara ang Batas Militar upang mag-organisa ng mga komunidad. Naging koordineytor siya ng Panday Sining sa Timog Katagalugan. Dinukot siya ng mga operatiba ng militar papunta sa isang pulong sa Makati at hindi na muling nakita. Isa siya sa sampung kasapi ng isang network sa Timog Katagalugan na nawala noong Hulyo at Agosto 1977.",
+    "sanggunian": [
+      "bantayog-rizalina-ilagan"
+    ],
+    "beripikado": false,
+    "tala": null
+  },
+  {
+    "id": "tullio-favali",
+    "pangalan": "Tullio Favali",
+    "edad": 38,
+    "hanapbuhay": "Paring misyonero (PIME)",
+    "uri": [
+      "pinatay"
+    ],
+    "petsa": {
+      "taon": 1985,
+      "buwan": 4,
+      "araw": 11
+    },
+    "lugar": {
+      "lalawigan": "North Cotabato",
+      "bayan": "Tulunan",
+      "lat": 6.833,
+      "lng": 124.883,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Sustinente, Italya. Dumating siya sa Pilipinas noong 1983 at naging kura paroko ng La Esperanza, Tulunan. Kilala siya ng kaniyang mga parokyano sa kaniyang kababaang-loob at kasimplehan. Pinatay siya ng mga kasapi ng isang paramilitar na grupo matapos niyang puntahan ang bahay kung saan nagtago ang mga residente. Ang kaniyang pagkamatay ay umani ng protesta mula sa publiko, sa Vatican, at sa pamahalaan ng Italya.",
+    "sanggunian": [
+      "bantayog-fr-tullio-favali"
+    ],
+    "beripikado": false,
+    "tala": null
+  },
+  {
+    "id": "cesar-climaco",
+    "pangalan": "Cesar Climaco",
+    "edad": 68,
+    "hanapbuhay": "Alkalde ng Lungsod Zamboanga",
+    "uri": [
+      "pinatay"
+    ],
+    "petsa": {
+      "taon": 1984,
+      "buwan": 11,
+      "araw": 14
+    },
+    "lugar": {
+      "lalawigan": "Zamboanga del Sur",
+      "bayan": "Lungsod Zamboanga",
+      "lat": 6.9214,
+      "lng": 122.079,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Lungsod Zamboanga at nagsilbing alkalde nito mula 1953 hanggang 1963, at muli mula 1980 bilang oposisyon. Hayag niyang tinutulan ang Batas Militar at hindi nagpagupit ng buhok hangga't hindi ito inaalis. Pinuna niya ang militar at pulisya sa mga krimeng hindi napaparusahan sa kaniyang lungsod. Binaril siya mula sa likod; hindi pa rin nalulutas ang kaso. Mga 200,000 katao ang dumalo sa kaniyang libing.",
+    "sanggunian": [
+      "bantayog-cesar-climaco"
+    ],
+    "beripikado": false,
+    "tala": null
+  },
+  {
+    "id": "alex-orcullo",
+    "pangalan": "Alexander Orcullo",
+    "edad": 38,
+    "hanapbuhay": "Mamamahayag, komentarista sa radyo, at kapitan ng barangay",
+    "uri": [
+      "pinatay",
+      "ikinulong"
+    ],
+    "petsa": {
+      "taon": 1984,
+      "buwan": 10,
+      "araw": 19
+    },
+    "lugar": {
+      "lalawigan": "Davao del Sur",
+      "bayan": "Tigatto, Lungsod Davao",
+      "lat": 7.115,
+      "lng": 125.63,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Davao del Sur. Naging pangulo ng St. Michael's College sa kaniyang bayan sa edad na 24, at kalaunan ay patnugot ng mga pahayagan sa Mindanao, komentarista sa radyo, at kapitan ng barangay Mandug. Noong 1972, pinamunuan niya ang isang martsa ng kabataan laban sa Batas Militar at nakulong. Inaresto siya muli noong Setyembre 1984. Pinatay siya sa Tigatto, Lungsod Davao noong mismong kaarawan niya.",
+    "sanggunian": [
+      "bantayog-alex-orcullo"
+    ],
+    "beripikado": false,
+    "tala": null
+  },
+  {
+    "id": "ninoy-aquino",
+    "pangalan": "Benigno Aquino Jr.",
+    "edad": 48,
+    "hanapbuhay": "Mamamahayag, senador, at lider ng oposisyon",
+    "uri": [
+      "pinatay",
+      "ikinulong"
+    ],
+    "petsa": {
+      "taon": 1983,
+      "buwan": 8,
+      "araw": 21
+    },
+    "lugar": {
+      "lalawigan": "Kalakhang Maynila",
+      "bayan": "Pasay (Manila International Airport)",
+      "lat": 14.5086,
+      "lng": 121.0198,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Concepcion, Tarlac. Naging pinakabatang alkalde, gobernador, at senador ng kaniyang panahon. Inaresto siya nang ideklara ang Batas Militar, ikinulong nang mag-isa, at hinatulan ng kamatayan ng isang tribunal militar noong 1978. Pinayagan siyang magpaopera sa Estados Unidos noong 1980. Binaril siya sa paliparan pagbalik niya noong 1983, at ang kaniyang pagkamatay ay nagpaalab sa mga protestang humantong sa EDSA.",
+    "sanggunian": [
+      "bantayog-ninoy-aquino"
+    ],
+    "beripikado": false,
+    "tala": null
+  },
+  {
+    "id": "jacobo-amatong",
+    "pangalan": "Jacobo Amatong",
+    "edad": 47,
+    "hanapbuhay": "Abogado, patnugot, at konsehal ng lungsod",
+    "uri": [
+      "pinatay"
+    ],
+    "petsa": {
+      "taon": 1984,
+      "buwan": 9,
+      "araw": null
+    },
+    "lugar": {
+      "lalawigan": "Zamboanga del Norte",
+      "bayan": "Lungsod Dipolog",
+      "lat": 8.5883,
+      "lng": 123.3409,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Lungsod Dipolog. Abogado, konsehal ng lungsod mula 1971, at patnugot-tagapaglathala ng Mindanao Observer, na nag-ulat tungkol sa mga pang-aabuso ng militar. Nagsalita siya sa isang rali laban sa mga pang-aabusong ito noong Setyembre 20, 1984, at naghahanda siyang sumama sa isang misyong maghahanap ng katotohanan. Binaril siya sa isang kalye sa Dipolog kasama ang kaibigang si Zorro Aguilar.",
+    "sanggunian": [
+      "bantayog-jacobo-amatong"
+    ],
+    "beripikado": false,
+    "tala": "Magkasalungat ang mga petsa sa Bantayog; Set. 24, 1984 ang nakatalang petsa ng kamatayan."
+  },
+  {
+    "id": "bobby-dela-paz",
+    "pangalan": "Remberto dela Paz",
+    "edad": 29,
+    "hanapbuhay": "Doktor at organisador ng kalusugang pangkomunidad",
+    "uri": [
+      "pinatay"
+    ],
+    "petsa": {
+      "taon": 1982,
+      "buwan": 4,
+      "araw": 23
+    },
+    "lugar": {
+      "lalawigan": "Samar",
+      "bayan": "Lungsod Catbalogan",
+      "lat": 11.775,
+      "lng": 124.886,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Maynila. Bumalik siya sa Samar noong 1978 kasama ang asawang si Sylvia, kapwa doktor, at nagtayo ng programang pangkalusugan sa Gandara gamit ang primary health care at halamang-gamot. Nang tawagin silang subersibo ng rehimen, lumipat sila sa Catbalogan at nagpatuloy. Binaril siya ng isang lalaki habang nasa kaniyang klinika.",
+    "sanggunian": [
+      "bantayog-bobby-dela-paz"
+    ],
+    "beripikado": false,
+    "tala": "Namatay pagsapit ng hatinggabi; Abril 24, 1982 ang nakatalang petsa ng kamatayan."
+  },
+  {
+    "id": "rudy-romano",
+    "pangalan": "Rudy Romano",
+    "edad": 44,
+    "hanapbuhay": "Paring Redentorista",
+    "uri": [
+      "nawala"
+    ],
+    "petsa": {
+      "taon": 1985,
+      "buwan": 7,
+      "araw": 11
+    },
+    "lugar": {
+      "lalawigan": "Cebu",
+      "bayan": "Tisa, Labangon, Lungsod Cebu",
+      "lat": 10.3,
+      "lng": 123.88,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Maynila at lumaki sa Villareal, Samar, panganay sa siyam na magkakapatid. Naordinahan noong 1964, nagtrabaho siya sa mga maralitang taga-lungsod sa Cebu at tumulong magtatag ng isang alyansa ng mga manggagawa. Dalawang beses siyang inaresto. Hinarang siya ng mga armadong lalaki habang nakamotorsiklo sa Tisa, Labangon at hindi na muling nakita.",
+    "sanggunian": [
+      "bantayog-fr-rudy-romano"
+    ],
+    "beripikado": false,
+    "tala": null
+  },
+  {
+    "id": "puri-pedro",
+    "pangalan": "Purificacion Pedro",
+    "edad": 28,
+    "hanapbuhay": "Social worker",
+    "uri": [
+      "pinatay"
+    ],
+    "petsa": {
+      "taon": 1977,
+      "buwan": 1,
+      "araw": 23
+    },
+    "lugar": {
+      "lalawigan": "Bataan",
+      "bayan": "Balanga (Bataan Provincial Hospital)",
+      "lat": 14.676,
+      "lng": 120.536,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Lungsod Laoag. Nagtapos sa Unibersidad ng Pilipinas at pang-10 sa board exam ng mga social worker noong 1969. Nagpatakbo siya ng day nursery at mga programang kooperatiba sa isang parokya sa Cubao, at nagboluntaryo para sa kilusan laban sa Chico Dam. Nasugatan siya sa isang operasyong militar sa Bataan at pinatay habang nasa ospital.",
+    "sanggunian": [
+      "bantayog-puri-purificacion-pedro"
+    ],
+    "beripikado": false,
+    "tala": null
+  },
+  {
+    "id": "antonio-tagamolila",
+    "pangalan": "Antonio Tagamolila",
+    "edad": 24,
+    "hanapbuhay": "Mamamahayag pangkampus",
+    "uri": [
+      "pinatay"
+    ],
+    "petsa": {
+      "taon": 1974,
+      "buwan": 2,
+      "araw": 18
+    },
+    "lugar": {
+      "lalawigan": "Aklan",
+      "bayan": "Libacao",
+      "lat": 11.48,
+      "lng": 122.3,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa La Paz, Lungsod Iloilo. Lumipat siya mula inhenyeriya patungong ekonomiks dahil mas makabuluhan daw ito sa pangangailangan ng bayan. Naging patnugot siya ng Philippine Collegian at pambansang pangulo ng College Editors Guild of the Philippines. Pumunta siya sa Panay matapos ideklara ang Batas Militar. Pinatay siya nang salakayin ng mga tropa ng pamahalaan ang kubong tinutuluyan nila sa hangganan ng Aklan at Capiz.",
+    "sanggunian": [
+      "bantayog-tagamolila-antonio-sandoval"
+    ],
+    "beripikado": false,
+    "tala": null
+  },
+  {
+    "id": "jessica-sales",
+    "pangalan": "Jessica Sales",
+    "edad": 25,
+    "hanapbuhay": "Guro ng sosyolohiya at agham pampulitika",
+    "uri": [
+      "nawala"
+    ],
+    "petsa": {
+      "taon": 1977,
+      "buwan": 7,
+      "araw": null
+    },
+    "lugar": {
+      "lalawigan": "Kalakhang Maynila",
+      "bayan": "Makati",
+      "lat": 14.5547,
+      "lng": 121.0244,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Maynila. Nagturo siya sa UP Manila at UP Los Baños at nag-organisa ng Kaguma, isang samahan ng mga guro na nagtanggol sa kanilang karapatan. Hinikayat niya ang mga mag-aaral na magdaos ng mga talakayan tungkol sa kalagayan ng bansa sa ilalim ng Batas Militar. Naghahanda siyang ipagtanggol ang kaniyang tesis sa master's nang siya ay mawala noong Hulyo 1977.",
+    "sanggunian": [
+      "bantayog-jessica-sales"
+    ],
+    "beripikado": false,
+    "tala": "Magkasalungat ang petsa sa Bantayog (Hulyo 30 o 31, 1977)."
+  },
+  {
+    "id": "cristina-catalla",
+    "pangalan": "Cristina Catalla",
+    "edad": 26,
+    "hanapbuhay": "Mag-aaral at organisador ng kabataan",
+    "uri": [
+      "nawala"
+    ],
+    "petsa": {
+      "taon": 1977,
+      "buwan": 7,
+      "araw": 31
+    },
+    "lugar": {
+      "lalawigan": "Kalakhang Maynila",
+      "bayan": "Makati",
+      "lat": 14.5547,
+      "lng": 121.0244,
+      "tinatayang_lokasyon": true
+    },
+    "talambuhay": "Ipinanganak sa Tondo, Maynila. Nag-aral ng ekonomiks sa UP Los Baños at naging kasamang patnugot ng pahayagang pangkampus. Umalis siya sa pag-aaral noong 1971 upang mag-organisa nang buong panahon, at kalaunan ay nag-organisa sa Batangas. Nawala siya sa Makati kasama ang iba pang kabataang aktibista. Noong 1978, sinabi ng militar sa mga pamilya na napatay sila sa isang engkuwentro, ngunit walang bangkay na naipakita.",
+    "sanggunian": [
+      "bantayog-cristina-catalla"
+    ],
+    "beripikado": false,
+    "tala": null
+  }
+]

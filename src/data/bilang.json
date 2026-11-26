@@ -1,0 +1,26 @@
+[
+  {
+    "bilang": "70,000",
+    "label": "ang ikinulong",
+    "source": "Amnesty International, 1972–1981. Ganito rin ang bilang na ginagamit ng mga historyador hanggang 1986.",
+    "refs": ["amnesty-2018", "mccoy-1999"]
+  },
+  {
+    "bilang": "34,000",
+    "label": "ang pinahirapan",
+    "source": "Amnesty International, 1972–1981. Ang ibang talaan hanggang 1986 ay nagsasabing 35,000.",
+    "refs": ["amnesty-2018", "mccoy-1999"]
+  },
+  {
+    "bilang": "3,257",
+    "label": "ang pinatay",
+    "source": "Bilang na binanggit ni Alfred McCoy. Higit 3,200 ayon sa Amnesty (1972–1981). May mga kritikong nagsasabing ang 3,257 ay sumasaklaw lamang sa 1975–1985.",
+    "refs": ["mccoy-1999", "amnesty-2018", "manilatimes-2016"]
+  },
+  {
+    "bilang": "737",
+    "label": "ang nawala at hindi na natagpuan",
+    "source": "Mga desaparecido, ayon sa talaang tinipon mula sa mga human rights monitor.",
+    "refs": ["desaparecidos-737"]
+  }
+]

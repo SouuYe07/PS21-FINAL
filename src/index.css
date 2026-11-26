@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  /* Wipe default palettes: only these three colors exist */
+  --color-*: initial;
+  --color-paper: #EAE3D3;
+  --color-ink: #1C1A17;
+  --color-muted: #5A544A;
+
+  /* One family */
+  --font-*: initial;
+  --font-sans: "Archivo", sans-serif;
+
+  /* No rounded corners, no shadows */
+  --radius-*: initial;
+  --shadow-*: initial;
+  --inset-shadow-*: initial;
+  --drop-shadow-*: initial;
+
+  /* Motion (§8): plain opacity only. Use with motion-safe: */
+  --animate-mark: fade-in 400ms ease-out both;  /* new markers */
+  --animate-swap: fade-in 200ms ease-out both;  /* story card change */
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
+
+@layer base {
+  html { background: var(--color-paper); color: var(--color-ink); }
+  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  em, i { font-style: normal; }           /* rule: no italics */
+
+  /* §12: visible focus, ink on paper (ink blocks override to paper) */
+  :focus-visible { outline: 2px solid var(--color-ink); outline-offset: 3px; }
+}
+
+/* Condensed display type: headlines, names, big numbers, dates */
+@utility display {
+  font-weight: 900;
+  font-stretch: 62%;
+  text-transform: uppercase;
+  line-height: 0.9;
+}
+
+/* The two rule weights */
+@utility rule-heavy { border-top: 4px solid var(--color-ink); }
+@utility rule-thin  { border-top: 1px solid var(--color-ink); }
+
+/* Content container */
+@utility wrap {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4vw, 48px);
+}
+
+/* Timeline slider: 4px ink track, ink rectangle thumb with paper border + ink outline. No circles. */
+@layer components {
+  .timeline-range {
+    appearance: none;
+    width: 100%;
+    height: 44px;
+    background: transparent;
+    cursor: pointer;
+  }
+  .timeline-range:focus-visible { outline-offset: 4px; }
+
+  .timeline-range::-webkit-slider-runnable-track { height: 4px; background: var(--color-ink); }
+  .timeline-range::-moz-range-track { height: 4px; background: var(--color-ink); }
+
+  .timeline-range::-webkit-slider-thumb {
+    appearance: none;
+    width: 18px;
+    height: 36px;
+    margin-top: -16px;
+    background: var(--color-ink);
+    border: 2px solid var(--color-paper);
+    outline: 2px solid var(--color-ink);
+    border-radius: 0;
+  }
+  .timeline-range::-moz-range-thumb {
+    box-sizing: border-box;
+    width: 18px;
+    height: 36px;
+    background: var(--color-ink);
+    border: 2px solid var(--color-paper);
+    outline: 2px solid var(--color-ink);
+    border-radius: 0;
+  }
+}
+
+/* Solid ink section, paper text. At most once per page. Focus outline flips to paper. */
+@utility ink-block {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  & :focus-visible { outline-color: var(--color-paper); }
+}
